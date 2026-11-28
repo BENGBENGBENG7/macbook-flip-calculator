@@ -412,7 +412,7 @@
  {
   "id": "carousell-1475641051",
   "platform": "carousell",
-  "description": "【2026-11-28 第170轮】仍显示 Reserved（自第168轮起），价格 S$1,899 不变，仍在工具内。\n【2026-11-26 第147轮 基准更新】同配置新增已确认成交 S$1,900（yskmail1061597 1475982013，2026-11-26 售出，Like new，电池100%/5循环，售出时挂牌价）；区间 S$1,889–2,000 不变，sampleCount 1 → 2；最好情况仍约 +S$101。\n【2026-11-24 新上架（新范围：基础款）】14寸 基础 M5 16GB/512GB · S$1,899（约¥9,829，按 5.1761 估计）· Like new。描述原文：\"Not urgent to sell, lowballers will be ignored. - Model: MacBook Pro 14-inch (M5 chip) - Memory/Storage: 16GB RAM / 512GB SSD - Battery Health: 100% (Like new) - Warranty: Valid until 18 June 2027 - Condition: Excellent, clean screen and keyboard - Includes: Original box - Status: Fully functional and ready for immediate use - Seldom used, selling as not used to Mac OS.\" 电池100%（循环次数未写）；保修至2027年6月18日；仅原盒（充电器未提）；\"seldom used\"。卖家 jaeraee（5.0，117评价，10年；个人卖家，主页 iPhone 16 Pro 已售、宝可梦卡、Switch 游戏/手柄、Google Nest Hub、水族过滤器等杂项）。面交 Northpoint City / Yishun MRT。照片4/4（第3张 About This Mac 截图：保修至2027年6月18日；第4张电池健康截图：100%、Normal）。注意：此前同卖家同机挂 S$1,988（第126轮见），本轮降至 S$1,899（降 S$89）。基准：同配置已成交 S$1,889（1笔，myhalo）；商家实价 super_it S$2,099（全新，2026-11-24）；现实卖价约 S$1,889–2,000；挂牌价 S$1,899 在区间内，最好情况约 +S$101。",
+  "description": "[2026-11-29 第173轮 基准更新] 同配置新增已确认成交 S$2,058（lovmal 1225999514，全新，1年新加坡保修）；区间 S$1,889-2,000 不变（全新机成交价高于区间上限，仅作参考），sampleCount 2 → 3；最好情况仍约 +S$101。\n【2026-11-28 第170轮】仍显示 Reserved（自第168轮起），价格 S$1,899 不变，仍在工具内。\n【2026-11-26 第147轮 基准更新】同配置新增已确认成交 S$1,900（yskmail1061597 1475982013，2026-11-26 售出，Like new，电池100%/5循环，售出时挂牌价）；区间 S$1,889–2,000 不变，sampleCount 1 → 2；最好情况仍约 +S$101。\n【2026-11-24 新上架（新范围：基础款）】14寸 基础 M5 16GB/512GB · S$1,899（约¥9,829，按 5.1761 估计）· Like new。描述原文：\"Not urgent to sell, lowballers will be ignored. - Model: MacBook Pro 14-inch (M5 chip) - Memory/Storage: 16GB RAM / 512GB SSD - Battery Health: 100% (Like new) - Warranty: Valid until 18 June 2027 - Condition: Excellent, clean screen and keyboard - Includes: Original box - Status: Fully functional and ready for immediate use - Seldom used, selling as not used to Mac OS.\" 电池100%（循环次数未写）；保修至2027年6月18日；仅原盒（充电器未提）；\"seldom used\"。卖家 jaeraee（5.0，117评价，10年；个人卖家，主页 iPhone 16 Pro 已售、宝可梦卡、Switch 游戏/手柄、Google Nest Hub、水族过滤器等杂项）。面交 Northpoint City / Yishun MRT。照片4/4（第3张 About This Mac 截图：保修至2027年6月18日；第4张电池健康截图：100%、Normal）。注意：此前同卖家同机挂 S$1,988（第126轮见），本轮降至 S$1,899（降 S$89）。基准：同配置已成交 S$1,889（1笔，myhalo）；商家实价 super_it S$2,099（全新，2026-11-24）；现实卖价约 S$1,889–2,000；挂牌价 S$1,899 在区间内，最好情况约 +S$101。",
   "url": "https://www.carousell.sg/p/apple-macbook-pro-14-inch-m5-chip-16gb-512gb-1475641051/",
   "image": "https://media.karousell.com/media/photos/products/2026/11/24/apple_macbook_pro_14inch_m5_ch_1795487236_5c619520_progressive.jpg",
   "images": [
@@ -433,12 +433,12 @@
   "warranty": "至2027-06-18",
   "saleLow": 1889,
   "saleHigh": 2000,
-  "soldSource": "已成交 S$1,889（1笔，myhalo，Carousell）/ S$1,900（1笔，yskmail1061597 1475982013，2026-11-26 售出，Like new，电池100%/5循环，售出时挂牌价）＋商家实价 mobilerelation S$1,848（2026-11-26）/ super_it S$2,099（全新，2026-11-24）",
+  "soldSource": "已成交 S$1,889（1笔，myhalo，Carousell）/ S$1,900（1笔，yskmail1061597 1475982013，2026-11-26 售出，Like new，电池100%/5循环，售出时挂牌价）/ S$2,058（1笔，lovmal 1225999514，全新，1年新加坡保修）＋商家实价 mobilerelation S$1,848（2026-11-26）/ super_it S$2,099（全新，2026-11-24）",
   "shippingSgd": 0,
   "repairSgd": 0,
   "feePercent": 0,
   "targetProfit": 101,
-  "sampleCount": 2,
+  "sampleCount": 3,
   "createdAt": 1795501601698
  },
  {
@@ -780,7 +780,7 @@
  {
   "id": "carousell-1474595495",
   "platform": "carousell",
-  "description": "【2026-11-25 第137轮 新上架（2026-11-21发布，本轮顶贴后首次进入最新搜索，约08:56更新）】15寸 Air M4 24GB/512GB · S$1,888（约¥9,759，按 5.1692 估计）· 天空蓝，Lightly used。描述原文：\"- Model: 15-inch MacBook Air (M4 Chip) - upgraded Memory: 24GB RAM - upgraded Storage: 512GB SSD - Battery Health: 92% - Condition: Clean screen and chassis, runs perfectly - Ideal for: Daily tasks and heavy workloads - Deal: PM for specs or to arrange a meetup\"。电池92%（照片显示 Battery Condition: Normal，最大容量92%），循环次数未注明；屏幕与机身干净，无划痕/磕碰说明；盒子/充电器/保修未注明；无 Buyer Protection，退货视卖家决定。卖家 crownear（5.0，59评价，7年9个月），面交 Woodleigh MRT。主页已核查：顶部以电子产品为主（另有 14寸 M4 Max 36GB S$3,100、NAS、iPad Pro M5、M4 Mac mini、ROG 笔电等），下方亦有家居/杂项（石子、POP MART、婚礼用品、滤水器），无 Professional Seller 徽章，属混合型个人卖家。照片 4/4。基准：无已确认成交价；最接近 15寸 Air M4 16/256 已成交 S$1,399（2笔，super_it 1462329424/1462327916）/ 15寸 Air M5 16/512 已成交 S$1,799（super_it 1466914695）/ 15寸 Air M4 32/2TB 已成交 S$2,199（super_it 1444597759）；24GB 大内存抵消一代芯片差距，推算个人现实卖价约 S$1,600–1,800，最好情况约 −S$88，可议价。",
+  "description": "[2026-11-29 第173轮 降价] S$1,888 → S$1,850（降 S$38，约 ¥196，按 5.16 估计）。最好情况约 -S$88 → -S$50。注：本轮浏览器另读电池100%/5循环、保修至2026-10-22，与存档照片核实的92%/循环未注明不符，未采纳，下轮照片复核。\n【2026-11-25 第137轮 新上架（2026-11-21发布，本轮顶贴后首次进入最新搜索，约08:56更新）】15寸 Air M4 24GB/512GB · S$1,850（约¥9,546，按 5.16 估计）· 天空蓝，Lightly used。描述原文：\"- Model: 15-inch MacBook Air (M4 Chip) - upgraded Memory: 24GB RAM - upgraded Storage: 512GB SSD - Battery Health: 92% - Condition: Clean screen and chassis, runs perfectly - Ideal for: Daily tasks and heavy workloads - Deal: PM for specs or to arrange a meetup\"。电池92%（照片显示 Battery Condition: Normal，最大容量92%），循环次数未注明；屏幕与机身干净，无划痕/磕碰说明；盒子/充电器/保修未注明；无 Buyer Protection，退货视卖家决定。卖家 crownear（5.0，59评价，7年9个月），面交 Woodleigh MRT。主页已核查：顶部以电子产品为主（另有 14寸 M4 Max 36GB S$3,100、NAS、iPad Pro M5、M4 Mac mini、ROG 笔电等），下方亦有家居/杂项（石子、POP MART、婚礼用品、滤水器），无 Professional Seller 徽章，属混合型个人卖家。照片 4/4。基准：无已确认成交价；最接近 15寸 Air M4 16/256 已成交 S$1,399（2笔，super_it 1462329424/1462327916）/ 15寸 Air M5 16/512 已成交 S$1,799（super_it 1466914695）/ 15寸 Air M4 32/2TB 已成交 S$2,199（super_it 1444597759）；24GB 大内存抵消一代芯片差距，推算个人现实卖价约 S$1,600–1,800，最好情况约 −S$88，可议价。",
   "url": "https://www.carousell.sg/p/15-inch-macbook-air-m4-24gb-ram-512gb-ssd-1474595495/",
   "image": "https://media.karousell.com/media/photos/products/2026/11/21/15-inch_macbook_air_m4_24gb_ram_1795233690_5c3773c1_progressive.jpg",
   "images": [
@@ -790,7 +790,7 @@
    "https://media.karousell.com/media/photos/products/2026/11/21/15-inch_macbook_air_m4_24gb_ram_1795233690_09ce5e9a_progressive.jpg"
   ],
   "seller": "crownear（5.0，59评价，7年9个月；混合型个人卖家）",
-  "priceCny": 9759,
+  "priceCny": 9546,
   "size": "15英寸",
   "chip": "M4",
   "memory": "24GB",
@@ -805,7 +805,7 @@
   "shippingSgd": 0,
   "repairSgd": 0,
   "feePercent": 0,
-  "targetProfit": -88,
+  "targetProfit": -50,
   "sampleCount": 0,
   "createdAt": 1795571644982
  },
@@ -1240,7 +1240,7 @@
  {
   "id": "carousell-1476183321",
   "platform": "carousell",
-  "description": "【2026-11-27 第163轮 基准更新】同配置新增首笔已确认 13寸成交 S$2,200（daspeculator 1475701376，Like new，2026-11-27 核实售出，售出时挂牌价）；区间 S$1,999–2,200 不变，sampleCount 0 → 1；最好情况不变（约 +S$10）。\n13寸 Air M5 24GB/1TB · S$2,190（约¥11,344，按 5.18 估计，固定价、不议价）· 银色，Excellent / 10/10。描述原文：\"2026 MacBook Air Model - Bought March 2026 - Model: MacBook Air 13-inch (Silver) - Processor: Powerful M5 chip - 10 CPU/10GPU/24GB RAM - Storage: 1TB SSD - Battery 100%, 13 Charging Cycles only - 3 Year Apple Care+ with accident coverage included (309 SGD) - Bought on Apple Store Singapore March 2026 - Condition: Excellent, clean screen and keyboard - Includes: Original box, Apple charging cable, and Apple Dynamic 40/60w power adapter - Performance: Top Configuration, very fast and reliable, ideal for work or creative projects and AI Work Selling as I just upgraded to new Apple MacBook Pro 16 Inch PROLED Fully functioning! Only 13 Charging Cycles (see screenshot) as only used a few times for my travels. Total Price 2958 SGD, selling for 2190 SGD No Bargain Handover at Orchard MRT or Ngee Ann City\" 电池100%/13循环；3年 AppleCare+ 含意外保障（2026年3月 Apple Store Singapore 购买）；原盒+充电线+40/60W 电源适配器；面交 Orchard MRT / Ngee Ann City。卖家 John @runaddicted（5.0，44评价，10年；个人卖家）。照片6/6（放大查看器重提，已验证）。⚠️注意：固定价不议价；无 Buyer Protection；描述中 PROLED 指卖家新买的 Pro，不是本机卖点。基准：同配置（13寸）无已确认成交价；最接近 Air M5 24/1TB 已成交 S$2,199（super_it 1458958439，Like new，电池100%，尺寸未注明）＋商家实价 gwmobile.sg 13寸 24/1TB S$1,999（在售）；现实卖价约 S$1,999–2,200，最好情况约 +S$10（3年 AppleCare+ 有支撑）。",
+  "description": "本轮新变为 Reserved（页面显示 Listing reserved，按钮已禁用），价格 S$2,190 不变，仍在工具内。\n【2026-11-27 第163轮 基准更新】同配置新增首笔已确认 13寸成交 S$2,200（daspeculator 1475701376，Like new，2026-11-27 核实售出，售出时挂牌价）；区间 S$1,999–2,200 不变，sampleCount 0 → 1；最好情况不变（约 +S$10）。\n13寸 Air M5 24GB/1TB · S$2,190（约¥11,344，按 5.18 估计，固定价、不议价）· 银色，Excellent / 10/10。描述原文：\"2026 MacBook Air Model - Bought March 2026 - Model: MacBook Air 13-inch (Silver) - Processor: Powerful M5 chip - 10 CPU/10GPU/24GB RAM - Storage: 1TB SSD - Battery 100%, 13 Charging Cycles only - 3 Year Apple Care+ with accident coverage included (309 SGD) - Bought on Apple Store Singapore March 2026 - Condition: Excellent, clean screen and keyboard - Includes: Original box, Apple charging cable, and Apple Dynamic 40/60w power adapter - Performance: Top Configuration, very fast and reliable, ideal for work or creative projects and AI Work Selling as I just upgraded to new Apple MacBook Pro 16 Inch PROLED Fully functioning! Only 13 Charging Cycles (see screenshot) as only used a few times for my travels. Total Price 2958 SGD, selling for 2190 SGD No Bargain Handover at Orchard MRT or Ngee Ann City\" 电池100%/13循环；3年 AppleCare+ 含意外保障（2026年3月 Apple Store Singapore 购买）；原盒+充电线+40/60W 电源适配器；面交 Orchard MRT / Ngee Ann City。卖家 John @runaddicted（5.0，44评价，10年；个人卖家）。照片6/6（放大查看器重提，已验证）。⚠️注意：固定价不议价；无 Buyer Protection；描述中 PROLED 指卖家新买的 Pro，不是本机卖点。基准：同配置（13寸）无已确认成交价；最接近 Air M5 24/1TB 已成交 S$2,199（super_it 1458958439，Like new，电池100%，尺寸未注明）＋商家实价 gwmobile.sg 13寸 24/1TB S$1,999（在售）；现实卖价约 S$1,999–2,200，最好情况约 +S$10（3年 AppleCare+ 有支撑）。",
   "url": "https://www.carousell.sg/p/new-apple-macbook-air-13-inch-m5-10-10-24gb-ram-1tb-3y-apple-care-1476183321/",
   "image": "https://media.karousell.com/media/photos/products/2026/11/27/new_apple_macbook_air_13inch_m_1795757105_2e4ba732_progressive.jpg",
   "images": [
@@ -1761,7 +1761,7 @@
  {
   "id": "carousell-1476358948",
   "platform": "carousell",
-  "description": "[2026-11-28 第169轮 新上架] 16寸 M5 Max 36GB/2TB · S$4,000（约¥20,680，按 5.17 估计）· Like new。描述原文：\"Fully functional, works perfectly\"。电池健康度 100%（循环次数未注明）；原装盒 + USB-C 电源适配器 + MagSafe 3 线；保修未注明。卖家 Mervyn Ng @vynnie（5.0，3条评价，11年；个人卖家，主页 iPhone 17 Pro、奶粉、球鞋等杂项，仅此一台 MacBook，无 Professional 徽章）。面交 Funan。照片 2/2（已验证）。基准：本配置无已确认成交价；最接近 14″ 同配置个人挂牌 S$4,900（Joyce Neo，Like new，固定价）/ S$5,100（qazdex，全新密封）/ S$5,130（housemaid，全新密封）/ S$5,190（power.ranger.524，AppleCare+ 至 2029-05）；16″ 通常高于 14″，区间估计 S$4,900–5,300，最好情况约 +S$1,300（仅供参考）。⚠️仅 3 条评价、仅 2 张照片，且 16″ 挂牌 S$4,000 明显低于 14″ 同配置挂牌（S$4,900 起），面交时务必开机核对 About This Mac 确认芯片/内存/存储与成色。",
+  "description": "S$4,000 → S$4,300（涨 S$300，约 ¥1,548，按 5.16 估计）；最好情况 +S$1,300 → +S$1,000。\n[2026-11-28 第169轮 新上架] 16寸 M5 Max 36GB/2TB · S$4,300（约¥22,188，按 5.16 估计）· Like new。描述原文：\"Fully functional, works perfectly\"。电池健康度 100%（循环次数未注明）；原装盒 + USB-C 电源适配器 + MagSafe 3 线；保修未注明。卖家 Mervyn Ng @vynnie（5.0，3条评价，11年；个人卖家，主页 iPhone 17 Pro、奶粉、球鞋等杂项，仅此一台 MacBook，无 Professional 徽章）。面交 Funan。照片 2/2（已验证）。基准：本配置无已确认成交价；最接近 14″ 同配置个人挂牌 S$4,900（Joyce Neo，Like new，固定价）/ S$5,100（qazdex，全新密封）/ S$5,130（housemaid，全新密封）/ S$5,190（power.ranger.524，AppleCare+ 至 2029-05）；16″ 通常高于 14″，区间估计 S$4,900–5,300，最好情况约 +S$1,000（仅供参考）。⚠️仅 3 条评价、仅 2 张照片，且 16″ 挂牌 S$4,000 明显低于 14″ 同配置挂牌（S$4,900 起），面交时务必开机核对 About This Mac 确认芯片/内存/存储与成色。",
   "url": "https://www.carousell.sg/p/apple-macbook-pro-16-inch-m5-max-36gb-2tb-1476358948/",
   "image": "https://media.karousell.com/media/photos/products/2026/11/28/apple_macbook_pro_16inch_m5_ma_1795846755_ee8b51c8_progressive.jpg",
   "images": [
@@ -1769,7 +1769,7 @@
    "https://media.karousell.com/media/photos/products/2026/11/28/apple_macbook_pro_16inch_m5_ma_1795846755_d696fb6f_progressive.jpg"
   ],
   "seller": "Mervyn Ng @vynnie（5.0，3条评价，11年；个人卖家）",
-  "priceCny": 20680,
+  "priceCny": 22188,
   "size": "16英寸",
   "chip": "M5 Max",
   "memory": "36GB",
@@ -1784,7 +1784,7 @@
   "shippingSgd": 0,
   "repairSgd": 0,
   "feePercent": 0,
-  "targetProfit": 1300,
+  "targetProfit": 1000,
   "sampleCount": 0,
   "createdAt": 1795853958981
  },
@@ -1885,5 +1885,36 @@
   "targetProfit": 105,
   "sampleCount": 2,
   "createdAt": 1795868100000
+ },
+ {
+  "id": "carousell-1476439641",
+  "platform": "carousell",
+  "description": "[2026-11-29 第173轮 新上架] 14寸 基础 M5 16GB/储存未确认 · S$1,999（约¥10,315，按 5.16 估计）· Like new。描述原文：\"WTT with Mac air + 16e phone or older m4 pro macbook pros or silver m5 same config - Model: MacBook Pro 14-inch - Chip: M5 chip - Memory: 16GB RAM - Color: Space Black - OS: mac OS Golden Gate 27.0.1 - Condition: Pristine screen and keyboard, 100% functional - Performance: Fast, reliable battery, handles heavy workloads with ease - Status: Ready for immediate collection - Battery: 12 cycles 100% battery health\"。电池100%/12循环；深空黑；盒子/充电器/保修均未提及；存储未说明（描述与照片均未见容量）。卖家 Yang Zach（@zachyang，4.9，11评价，2年；个人卖家，主页键盘/鼠标/耳机/游戏帐号等，仅此一台 MacBook，无 Professional Seller 徽章）。面交 Bus Stop 44169（Bef Bt Batok West Ave 5）。约 2026-11-28 22:40 上架。照片 3/3（浏览器在放大查看器核对）。注意：本帖首要意图为换机（WTT：想换 Mac Air + 16e 手机、旧款 M4 Pro 或同配置银色 M5），页面虽有 S$1,999 Buy 按钮，但非纯出售帖，购买前需确认卖家是否接受直接购买；存储未确认，面交时务必核对 About This Mac。基准：同配置（14寸基础 M5 16/512）已成交 S$1,889（1笔，myhalo）/ S$1,900（1笔，yskmail1061597，2026-11-26）/ S$2,058（1笔，lovmal 1225999514，全新，1年新加坡保修）；商家实价 super_it S$2,099（全新）/ mobilerelation S$1,848-1,878；现实卖价约 S$1,889-2,000（Like-new 档）；挂牌价 S$1,999 在区间顶端，最好情况约 +S$1（仅供参考，价格不筛选；若存储为 256GB 则区间更低）。",
+  "url": "https://www.carousell.sg/p/wtt-apple-macbook-pro-14-inch-m5-16gb-ram-1476439641/",
+  "image": "https://media.karousell.com/media/photos/products/2026/11/28/wtt_apple_macbook_pro_14_inch_m5_16gb_ram_1764335123_8dba9320_progressive.jpg",
+  "images": [
+   "https://media.karousell.com/media/photos/products/2026/11/28/wtt_apple_macbook_pro_14_inch_m5_16gb_ram_1764335123_8dba9320_progressive.jpg",
+   "https://media.karousell.com/media/photos/products/2026/11/28/wtt_apple_macbook_pro_14_inch_m5_16gb_ram_1764335123_7da02351_progressive.jpg",
+   "https://media.karousell.com/media/photos/products/2026/11/28/wtt_apple_macbook_pro_14_inch_m5_16gb_ram_1764335123_e784aab1_progressive.jpg"
+  ],
+  "seller": "Yang Zach（@zachyang，4.9，11评价，2年；个人卖家）",
+  "priceCny": 10315,
+  "size": "14英寸",
+  "chip": "M5",
+  "memory": "16GB",
+  "storage": "未确认",
+  "battery": "100%",
+  "cycles": 12,
+  "condition": "Like new（Pristine screen and keyboard）",
+  "warranty": "未注明",
+  "saleLow": 1889,
+  "saleHigh": 2000,
+  "sampleCount": 3,
+  "soldSource": "已成交 S$1,889（1笔，myhalo，Carousell）/ S$1,900（1笔，yskmail1061597 1475982013，2026-11-26 售出，Like new，电池100%/5循环，售出时挂牌价）/ S$2,058（1笔，lovmal 1225999514，全新，1年新加坡保修）＋商家实价 super_it S$2,099（全新，2026-11-24）/ mobilerelation S$1,848-1,878（2026-11-26）",
+  "shippingSgd": 0,
+  "repairSgd": 0,
+  "feePercent": 0,
+  "targetProfit": 1,
+  "createdAt": 1795882531048
  }
 ]
