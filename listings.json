@@ -2626,7 +2626,7 @@
  {
   "id": "carousell-1476930022",
   "platform": "carousell",
-  "description": "[2026-12-01 第202轮 新上架] 14寸 M4 Pro 24GB/512GB · S$2,500（约¥12,925，按 5.17 估计）· Lightly used。描述原文：\"APPLE MacBook Pro 14 / M4 pro / 24GB RAM / 512GB SSD / Battery health 100% / cycle count :125 / original apple\"。电池100%/125循环；激活锁已关闭（图8截图证实）；盒子/充电器/保修未注明。面交 Bukit Panjang MRT / Bugis MRT。卖家 tenjungsen97359（5.0，6评价，约4年；个人卖家，主页为个人杂物）。照片 9/9（已 curl 验证 200；注意：第4张特写见机身边角一处小磕痕，描述文字未提及——按零遗漏规则收录，请用户自行甄别；其余照片无明显损伤）。基准：同配置 14寸 M4 Pro 24/512 已成交 S$2,200（1笔，个人 Xellxe，2026-11-23）/ S$2,299（super_it，2026-11-21）＋商家实价 gwmobile.sg S$2,199；区间 S$2,100–2,220，最好情况约 −S$280，须砍价。",
+  "description": "[2026-12-02 第204轮 降价 S$2,500 → S$2,250（降 S$250，约¥1,293，按 5.17 估计）。最好情况约 −S$280 → −S$30。] [2026-12-01 第202轮 新上架] 14寸 M4 Pro 24GB/512GB · S$2,250（约¥11,633，按 5.17 估计）· Lightly used。描述原文：\"APPLE MacBook Pro 14 / M4 pro / 24GB RAM / 512GB SSD / Battery health 100% / cycle count :125 / original apple\"。电池100%/125循环；激活锁已关闭（图8截图证实）；盒子/充电器/保修未注明。面交 Bukit Panjang MRT / Bugis MRT。卖家 tenjungsen97359（5.0，6评价，约4年；个人卖家，主页为个人杂物）。照片 9/9（已 curl 验证 200；注意：第4张特写见机身边角一处小磕痕，描述文字未提及——按零遗漏规则收录，请用户自行甄别；其余照片无明显损伤）。基准：同配置 14寸 M4 Pro 24/512 已成交 S$2,200（1笔，个人 Xellxe，2026-11-23）/ S$2,299（super_it，2026-11-21）＋商家实价 gwmobile.sg S$2,199；区间 S$2,100–2,220，最好情况约 −S$280，须砍价。",
   "url": "https://www.carousell.sg/p/apple-macbook-pro-1476930022/",
   "image": "https://media.karousell.com/media/photos/products/2026/12/1/apple_macbook_pro_1796120556_f622734a_progressive.jpg",
   "images": [
@@ -2641,7 +2641,7 @@
    "https://media.karousell.com/media/photos/products/2026/12/1/apple_macbook_pro_1796120556_a12ea183_progressive.jpg"
   ],
   "seller": "tenjungsen97359（5.0，6评价，约4年；个人卖家，主页个人杂物）",
-  "priceCny": 12925,
+  "priceCny": 11633,
   "size": "14英寸",
   "chip": "M4 Pro",
   "memory": "24GB",
@@ -2657,7 +2657,7 @@
   "shippingSgd": 0,
   "repairSgd": 0,
   "feePercent": 0,
-  "targetProfit": -280,
+  "targetProfit": -30,
   "createdAt": 1796127725564
  },
  {
@@ -2895,5 +2895,38 @@
   "feePercent": 0,
   "targetProfit": 200,
   "createdAt": 1796135637740
+ },
+ {
+  "id": "carousell-1476974722",
+  "platform": "carousell",
+  "description": "[2026-12-02 第204轮 新上架] 16寸 M2 Pro 32GB/1TB · S$1,600（约¥8,272，按 5.17 估计）· Like new。描述原文：\"Here’s my 16-inch MacBook Pro (2023), a reliable laptop for work, study, and entertainment. Model & Specs: Model: MacBook Pro 16-inch (2023) Processor: Apple M2 Pro chip Memory: 32GB RAM Storage: 1TB SSD Graphics: 19-core GPU Color: Space Gray, Battery: - Battery Health: 82% - Cycle Count: 399, Condition: Clean screen and keyboard, Includes: Original box, Performance: Handles heavy tasks smoothly, This MacBook is perfect for professionals, students, and creatives who need a powerful and reliable device. Grab it before it’s gone!\"。电池82%/399循环；屏幕与键盘干净，未提任何损坏；含原装盒；充电器未注明；保修未注明。面交 Newton MRT / Downtown MRT。卖家 stelgrc / Stella G（5.0，4评价，12年1个月；个人卖家，主页仅本机在售，其余为家居杂物）。照片 5/5（已 curl 验证 200）。注意：同卖家同机（电池82%/399循环、原盒、Newton/Downtown 面交）曾以 1476469599 上架，第198轮显示已售后又以新编号同价重新上架——第198轮记录的 S$1,600 成交已撤回，本配置暂无已确认成交价。基准：本配置无已确认成交价；最接近 16″ M2 Pro 16/512 已成交 S$1,499（1笔，super_it，2026-11-24）＋商家实价 playforce 16″ M2 Pro 16/512 S$1,749；区间 S$1,499–1,900 为估计，最好情况约 +S$300。",
+  "url": "https://www.carousell.sg/p/macbook-pro-16-inch-m2-pro-32gb-ram-1tb-ssd-1476974722/",
+  "image": "https://media.karousell.com/media/photos/products/2026/12/1/macbook_pro_16inch_m2_pro_32gb_1796136011_04fa4ace_progressive.jpg",
+  "images": [
+   "https://media.karousell.com/media/photos/products/2026/12/1/macbook_pro_16inch_m2_pro_32gb_1796136011_04fa4ace_progressive.jpg",
+   "https://media.karousell.com/media/photos/products/2026/12/1/macbook_pro_16inch_m2_pro_32gb_1796136011_97be1d02_progressive.jpg",
+   "https://media.karousell.com/media/photos/products/2026/12/1/macbook_pro_16inch_m2_pro_32gb_1796136011_69a8bf25_progressive.jpg",
+   "https://media.karousell.com/media/photos/products/2026/12/1/macbook_pro_16inch_m2_pro_32gb_1796136011_56ebf510_progressive.jpg",
+   "https://media.karousell.com/media/photos/products/2026/12/1/macbook_pro_16inch_m2_pro_32gb_1796136011_22978ddf_progressive.jpg"
+  ],
+  "seller": "stelgrc（5.0，4评价，约12年；个人卖家，主页仅本机在售）",
+  "priceCny": 8272,
+  "size": "16英寸",
+  "chip": "M2 Pro",
+  "memory": "32GB",
+  "storage": "1TB",
+  "battery": "82%",
+  "cycles": 399,
+  "condition": "Like new；电池82%/399循环",
+  "warranty": "未注明",
+  "saleLow": 1499,
+  "saleHigh": 1900,
+  "sampleCount": 0,
+  "soldSource": "无已确认成交价（原记录 S$1,600 成交已撤回，见第 204 轮）；最接近 16″ M2 Pro 16/512 已成交 S$1,499（1笔，super_it，2026-11-24，售出时挂牌价）＋商家实价 playforce 16″ M2 Pro 16/512 S$1,749（2026-12-01）",
+  "shippingSgd": 0,
+  "repairSgd": 0,
+  "feePercent": 0,
+  "targetProfit": 300,
+  "createdAt": 1796141988153
  }
 ]
